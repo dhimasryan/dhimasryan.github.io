@@ -36,4 +36,4 @@ I welcome prospective Master's and Ph.D. students, as well as undergraduate stud
 
 Whether you are interested in advancing speech technology, exploring speech quality assessment and enhancement, or developing AI models for real-world applications, I would be happy to discuss your ideas and research interests.
 
-If you are interested in joining our lab, please email me with (SAIL – Prospective Student) in the subject line and include a brief self-introduction, your CV, and a description of your research interests.
+If you are interested in joining our lab, please email me (ryandhimas "at" saturn.yzu.edu.tw) with (SAIL – Prospective Student) in the subject line and include a brief self-introduction, your CV, and a description of your research interests.
