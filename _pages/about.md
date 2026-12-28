@@ -30,8 +30,7 @@ I am a <a href="https://www.webofscience.com/wos/author/record/IQR-6465-2023" ta
  
 My research interests include deep learning, speech processing, speech recognition, neural speech assessment, hearing assistive technology, and multi-modal systems. Please kindly check the following <a href="https://scholar.google.com/citations?user=czoBHtoAAAAJ&hl=en" target="_blank">link</a> for more up-to-date publications.
 
-
-*Prospective Students*
+Prospective Students
 
 I welcome prospective Master's and Ph.D. students, as well as undergraduate students interested in research projects, to join the Speech and Auditory Intelligence Lab (SAIL). Our research interests include speech and audio processing, auditory intelligence, neural speech assessment, and multi-modal systems.
 
